@@ -1,0 +1,28 @@
+astro
+.git
+.env
+airflow_settings.yaml
+logs/
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+airflow.db
+airflow.cfg
+.astro/standalone/
+
+# Local datasets
+data/*.csv
+
+# Exclude artifacts by default
+artifacts/*
+!artifacts/champion/
+!artifacts/champion/**
+!artifacts/scoring/
+!artifacts/scoring/*.json
+
+# Python and editor files
+.pytest_cache/
+.vscode/
+.idea/
